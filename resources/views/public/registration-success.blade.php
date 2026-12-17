@@ -782,7 +782,7 @@
                                 <span class="info-value">
                                     {{ $member->member_number }}
                                 </span>
-
+                                
                             </div>
 
 
