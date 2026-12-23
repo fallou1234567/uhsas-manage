@@ -142,7 +142,7 @@
                     flex-direction: column;
                     align-items: center;
                     text-align: center;
-                    padding: 7% 1.8% 16%;
+                    padding: 18% 1.8% 16%;
                     background: #fff;
                     border-right: 1.5px solid #176b3a;
                 }
@@ -337,7 +337,7 @@
                     width: 100%;
                     gap: 7px;
                     color: #424a44;
-                    font-size: clamp(26px, 1.32vw, 16px);
+                    font-size: clamp(32px, 1.32vw, 18px);
                     line-height: 1.2;
                     box-sizing: border-box;
                 }
@@ -494,7 +494,7 @@
                     justify-content: space-evenly;
                     gap: 10px;
                     padding: 0 1% 1%;
-                    font-size: clamp(22px, 1.05vw, 13px);
+                    font-size: clamp(30px, 1.05vw, 14px);
                     font-weight: 800;
                 }
 
@@ -564,7 +564,7 @@
                     width: 22%;
                     color: #fff;
                     text-align: center;
-                    font-size: clamp(18px, .85vw, 11px);
+                    font-size: clamp(20px, .85vw, 14px);
                     line-height: 1.12;
                     font-weight: 800;
                 }
@@ -745,7 +745,7 @@
                         <div id="membership-card" class="membership-card" data-member-card>
                             <div class="card-top-border"></div>
                             <div class="card-watermark"></div>
-
+<br><br><br><br><br>
                             <aside class="card-left-panel">
                                 <img src="{{ asset('asset/images/logo-uhsas.jpeg') }}" alt="Logo UHSAS"
                                     class="card-left-logo" crossorigin="anonymous">
